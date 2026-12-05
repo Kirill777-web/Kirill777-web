@@ -22,6 +22,7 @@ Let’s connect and strengthen digital security together!
 
 ## 🎓 Certifications  
 
+[<img src="Cybersecurity Defense Analyst.png" width="100"/>](https://www.credly.com/badges/977cb2e4-b0f3-4d18-ba11-74364e5000df/public_url)
 [<img src="CompTIASecurityPlus.png" width="100"/>](https://www.credly.com/badges/f9dec88e-a3ab-4581-b295-602fe247e321/public_url)
 [<img src="CompTIANetworkPlus.png" width="100"/>](https://www.credly.com/badges/c80f4603-fc26-4175-b5fe-2064b6c46991/public_url)
 [<img src="CompTIAAPlus.png" width="100"/>](https://www.credly.com/badges/535b324e-37cc-48ab-8dfc-a722ff549f4b/public_url)
