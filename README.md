@@ -16,8 +16,6 @@ Let’s connect and strengthen digital security together!
 
 ## 🚀 Technical Focus  
 
-- **Full Stack Development**: Python, Django, JavaScript, React, SQL, MongoDB  
-- **Cloud & DevOps**: AWS (Certified Cloud Practitioner), Docker, CI/CD  
 - **Cybersecurity**: Web application security, penetration testing, network defense  
 
 ---
